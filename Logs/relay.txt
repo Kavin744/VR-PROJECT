@@ -1,0 +1,250 @@
+[2026-02-11T03:51:11.924Z] [INFO] === RELAY SERVER STARTED ===
+[2026-02-11T03:51:11.931Z] [INFO] Creating RelayEditor...
+[2026-02-11T03:51:11.931Z] [INFO] Initializing relay components...
+[2026-02-11T03:51:11.929Z] [INFO] Starting relay server...
+[2026-02-11T03:51:11.930Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "--relay",
+  "--port",
+  "9001",
+  "--mcp-client-port",
+  "9002",
+  "--editor-pid",
+  "2956",
+  "--shutdown-delay",
+  "180"
+]
+[2026-02-11T03:51:11.930Z] [INFO] Parsed config: {
+  "port": 9001,
+  "mcpClientPort": 9002,
+  "editorPid": "2956",
+  "shutdownDelaySeconds": 180
+}
+[2026-02-11T03:51:11.961Z] [INFO] WebSocket server started
+[2026-02-11T03:51:11.962Z] [INFO] Relay server initialization completed
+[2026-02-11T03:51:11.964Z] [INFO] MCP Client initialized at port: 9002
+[2026-02-11T03:51:12.021Z] [INFO] Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-02-11T03:51:12.880Z] [INFO] Unity client connected with ID: editor-2956-2gm07p
+[2026-02-11T03:51:12.928Z] [DEBUG] Server validation check - testing availability
+[2026-02-11T03:51:13.327Z] [INFO] Secure credential storage (keytar) loaded successfully
+[2026-02-11T05:10:06.701Z] [ERROR] Claude Code CLI not found. Install Claude Code (https://docs.anthropic.com/en/docs/agents-and-tools/claude-code) or set CLAUDE_CODE_EXECUTABLE env var.
+[2026-02-11T05:10:06.720Z] [DEBUG] [provider-version] cursor-agent not found in PATH
+[2026-02-11T05:10:06.722Z] [DEBUG] Sent provider versions: 2 providers
+[2026-02-11T05:10:06.721Z] [DEBUG] [provider-version] Fetched versions: [{"id":"gemini","version":"0.26.0","isCustom":true},{"id":"codex","version":"0.9.1","isCustom":true}]
+[2026-02-11T05:21:21.852Z] [DEBUG] MessageSender blocked
+[2026-02-11T05:21:21.882Z] [DEBUG] MessageSender blocked
+[2026-02-11T05:21:21.883Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-11T05:21:21.891Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-11T05:21:21.898Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-11T05:23:44.518Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-11T05:23:44.518Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-11T05:23:44.519Z] [INFO] Unity client connected with ID: editor-2956-98374q
+[2026-02-11T05:23:45.680Z] [DEBUG] Server validation check - testing availability
+[2026-02-11T10:32:24.525Z] [DEBUG] MessageSender blocked
+[2026-02-11T10:32:24.533Z] [DEBUG] MessageSender blocked
+[2026-02-11T10:32:24.534Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-11T10:32:24.534Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-11T10:32:24.559Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-11T16:24:39.677Z] [INFO] === RELAY SERVER STARTED ===
+[2026-02-11T16:24:39.682Z] [INFO] Creating RelayEditor...
+[2026-02-11T16:24:39.682Z] [INFO] Initializing relay components...
+[2026-02-11T16:24:39.681Z] [INFO] Parsed config: {
+  "port": 9001,
+  "mcpClientPort": 9002,
+  "editorPid": "19300",
+  "shutdownDelaySeconds": 180
+}
+[2026-02-11T16:24:39.681Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "--relay",
+  "--port",
+  "9001",
+  "--mcp-client-port",
+  "9002",
+  "--editor-pid",
+  "19300",
+  "--shutdown-delay",
+  "180"
+]
+[2026-02-11T16:24:39.681Z] [INFO] Starting relay server...
+[2026-02-11T16:24:39.698Z] [INFO] WebSocket server started
+[2026-02-11T16:24:39.698Z] [INFO] Relay server initialization completed
+[2026-02-11T16:24:39.698Z] [INFO] MCP Client initialized at port: 9002
+[2026-02-11T16:24:39.732Z] [INFO] Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-02-11T16:24:39.797Z] [INFO] Unity client connected with ID: editor-19300-pd4m8h
+[2026-02-11T16:24:39.881Z] [DEBUG] Server validation check - testing availability
+[2026-02-11T16:59:19.945Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-11T16:59:19.945Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-11T16:59:19.945Z] [DEBUG] MessageSender blocked
+[2026-02-11T16:59:19.944Z] [DEBUG] MessageSender blocked
+[2026-02-11T16:59:19.947Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-11T16:59:35.368Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-11T16:59:35.368Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-11T16:59:35.369Z] [INFO] Unity client connected with ID: editor-19300-71dewm
+[2026-02-11T16:59:36.289Z] [DEBUG] Server validation check - testing availability
+[2026-02-11T17:19:48.868Z] [INFO] Shutdown request received from client editor-19300-71dewm
+[2026-02-11T17:19:48.869Z] [INFO] Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-02-11T17:19:48.871Z] [INFO] Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-02-11T17:19:48.924Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-11T17:19:48.924Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-11T17:19:48.923Z] [DEBUG] MessageSender blocked
+[2026-02-11T17:19:48.923Z] [DEBUG] MessageSender blocked
+[2026-02-11T17:19:48.924Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-12T04:33:30.498Z] [INFO] === RELAY SERVER STARTED ===
+[2026-02-12T04:33:30.504Z] [INFO] Creating RelayEditor...
+[2026-02-12T04:33:30.504Z] [INFO] Initializing relay components...
+[2026-02-12T04:33:30.503Z] [INFO] Starting relay server...
+[2026-02-12T04:33:30.503Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "--relay",
+  "--port",
+  "9001",
+  "--mcp-client-port",
+  "9002",
+  "--editor-pid",
+  "21380",
+  "--shutdown-delay",
+  "180"
+]
+[2026-02-12T04:33:30.504Z] [INFO] Parsed config: {
+  "port": 9001,
+  "mcpClientPort": 9002,
+  "editorPid": "21380",
+  "shutdownDelaySeconds": 180
+}
+[2026-02-12T04:33:30.526Z] [INFO] WebSocket server started
+[2026-02-12T04:33:30.526Z] [INFO] Relay server initialization completed
+[2026-02-12T04:33:30.526Z] [INFO] MCP Client initialized at port: 9002
+[2026-02-12T04:33:30.574Z] [INFO] Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-02-12T04:33:49.262Z] [INFO] Unity client connected with ID: editor-21380-ruh5p4
+[2026-02-12T04:33:49.437Z] [DEBUG] Server validation check - testing availability
+[2026-02-12T04:33:49.688Z] [DEBUG] MessageSender blocked
+[2026-02-12T04:33:49.688Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-12T04:33:49.688Z] [DEBUG] MessageSender blocked
+[2026-02-12T04:33:49.689Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-12T04:33:49.689Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-12T04:33:49.690Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-12T04:33:49.691Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-12T04:33:49.691Z] [INFO] Unity client connected with ID: editor-21380-4gff2n
+[2026-02-12T04:33:49.742Z] [DEBUG] Server validation check - testing availability
+[2026-02-12T09:28:34.499Z] [INFO] Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-02-12T09:28:34.500Z] [INFO] Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-02-12T09:28:34.497Z] [INFO] Shutdown request received from client editor-21380-4gff2n
+[2026-02-12T09:28:34.538Z] [DEBUG] MessageSender blocked
+[2026-02-12T09:28:34.539Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-12T09:28:34.538Z] [DEBUG] MessageSender blocked
+[2026-02-12T09:28:34.539Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-12T09:28:34.539Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T04:55:31.451Z] [INFO] === RELAY SERVER STARTED ===
+[2026-02-14T04:55:31.457Z] [INFO] Creating RelayEditor...
+[2026-02-14T04:55:31.457Z] [INFO] Initializing relay components...
+[2026-02-14T04:55:31.455Z] [INFO] Starting relay server...
+[2026-02-14T04:55:31.455Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "--relay",
+  "--port",
+  "9001",
+  "--mcp-client-port",
+  "9002",
+  "--editor-pid",
+  "23084",
+  "--shutdown-delay",
+  "180"
+]
+[2026-02-14T04:55:31.456Z] [INFO] Parsed config: {
+  "port": 9001,
+  "mcpClientPort": 9002,
+  "editorPid": "23084",
+  "shutdownDelaySeconds": 180
+}
+[2026-02-14T04:55:31.473Z] [INFO] WebSocket server started
+[2026-02-14T04:55:31.473Z] [INFO] Relay server initialization completed
+[2026-02-14T04:55:31.474Z] [INFO] MCP Client initialized at port: 9002
+[2026-02-14T04:55:31.501Z] [INFO] Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-02-14T05:30:51.308Z] [INFO] Unity client connected with ID: editor-23084-xnl1r3
+[2026-02-14T05:30:51.568Z] [DEBUG] MessageSender blocked
+[2026-02-14T05:30:51.570Z] [DEBUG] MessageSender blocked
+[2026-02-14T05:30:51.570Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T05:30:51.570Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T05:30:51.574Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T05:30:51.575Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T05:30:51.580Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T05:30:51.580Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T05:30:51.580Z] [INFO] Unity client connected with ID: editor-23084-1prb61
+[2026-02-14T05:30:51.667Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T05:30:58.176Z] [DEBUG] MessageSender blocked
+[2026-02-14T05:30:58.180Z] [DEBUG] MessageSender blocked
+[2026-02-14T05:30:58.180Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T05:30:58.180Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T05:30:58.180Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T05:31:12.306Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T05:31:12.306Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T05:31:12.307Z] [INFO] Unity client connected with ID: editor-23084-wtojca
+[2026-02-14T05:31:13.102Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T07:16:18.981Z] [INFO] Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-02-14T07:16:18.977Z] [INFO] Shutdown request received from client editor-23084-wtojca
+[2026-02-14T07:16:18.982Z] [INFO] Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-02-14T07:16:18.992Z] [DEBUG] MessageSender blocked
+[2026-02-14T07:16:19.000Z] [DEBUG] MessageSender blocked
+[2026-02-14T07:16:19.000Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T07:16:19.001Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T07:16:19.001Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T17:01:02.359Z] [INFO] === RELAY SERVER STARTED ===
+[2026-02-14T17:01:02.364Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "--relay",
+  "--port",
+  "9001",
+  "--mcp-client-port",
+  "9002",
+  "--editor-pid",
+  "29992",
+  "--shutdown-delay",
+  "180"
+]
+[2026-02-14T17:01:02.365Z] [INFO] Parsed config: {
+  "port": 9001,
+  "mcpClientPort": 9002,
+  "editorPid": "29992",
+  "shutdownDelaySeconds": 180
+}
+[2026-02-14T17:01:02.364Z] [INFO] Starting relay server...
+[2026-02-14T17:01:02.365Z] [INFO] Creating RelayEditor...
+[2026-02-14T17:01:02.365Z] [INFO] Initializing relay components...
+[2026-02-14T17:01:02.385Z] [INFO] Relay server initialization completed
+[2026-02-14T17:01:02.384Z] [INFO] WebSocket server started
+[2026-02-14T17:01:02.385Z] [INFO] MCP Client initialized at port: 9002
+[2026-02-14T17:01:02.431Z] [INFO] Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-02-14T17:01:08.146Z] [INFO] Unity client connected with ID: editor-29992-668065
+[2026-02-14T17:01:08.196Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T17:01:08.408Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:01:08.409Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:01:08.409Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T17:01:08.410Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T17:01:08.410Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T17:01:08.412Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T17:01:08.413Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T17:01:08.413Z] [INFO] Unity client connected with ID: editor-29992-xlx9t6
+[2026-02-14T17:01:08.497Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T17:03:18.466Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T17:03:18.466Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:03:18.466Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T17:03:18.466Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-02-14T17:03:18.465Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:03:35.091Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T17:03:35.092Z] [INFO] Unity client connected with ID: editor-29992-fm3g1z
+[2026-02-14T17:03:35.091Z] [DEBUG] MessageSender unblocked (0 messages pending replay)
+[2026-02-14T17:03:36.239Z] [DEBUG] Server validation check - testing availability
+[2026-02-14T17:56:51.806Z] [INFO] Shutdown request received from client editor-29992-fm3g1z
+[2026-02-14T17:56:51.812Z] [INFO] Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-02-14T17:56:51.814Z] [INFO] Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-02-14T17:56:51.829Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:56:51.854Z] [DEBUG] MessageSender blocked
+[2026-02-14T17:56:51.855Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-02-14T17:56:51.858Z] [WARN] Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-02-14T17:56:51.864Z] [INFO] Auto-shutdown timer started due to client disconnection
